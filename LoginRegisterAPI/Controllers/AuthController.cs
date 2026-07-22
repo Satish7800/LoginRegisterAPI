@@ -25,7 +25,7 @@ namespace LoginRegisterAPI.Controllers
         [HttpPost("register")]
         public async Task<IActionResult> Register(RegisterDto dto)
         {
-            var exists = await _context.Users.AnyAsync(x => x.Email == dto.Email);  // It return true or false
+            var exists = await _context.Users.AnyAsync(x => x.Email == dto.Email);  // It return true or false.
 
             if (exists)
             {
