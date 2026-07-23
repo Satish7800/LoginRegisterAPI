@@ -12,5 +12,6 @@ namespace LoginRegisterAPI.Data
         }
 
         public DbSet<User> Users => Set<User>();
+        public DbSet<Employee> Employees => Set<Employee>();
     }
 }
